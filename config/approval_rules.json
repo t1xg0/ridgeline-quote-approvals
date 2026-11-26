@@ -1,0 +1,16 @@
+{
+  "version": "2026-10-12",
+  "specialist_discount_max_pct": 15,
+  "regional_discount_max_pct": 25,
+  "manager_net_total_threshold": 25000,
+  "confidence_min": 0.85,
+  "stock_max_age_hours": 24,
+  "reporting_max_age_hours": 36,
+  "duplicate_window_hours": 24,
+  "regional_approvers": {"West": "U01", "Central": "U02", "East": "U03"},
+  "vp_approver_id": "U05",
+  "stock_timeout_seconds": 2,
+  "stock_max_attempts": 3,
+  "stock_backoff_seconds": 0.1,
+  "stock_max_backoff_seconds": 2
+}
